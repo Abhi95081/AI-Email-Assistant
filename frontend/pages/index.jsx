@@ -1,0 +1,4 @@
+// Dashboard landing page
+export default function Home() {
+  return <div>Dashboard Home</div>;
+}
